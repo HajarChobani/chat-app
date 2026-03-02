@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+**/node_modules/
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Garder seulement les modèles d'env
+!client/.env.example
+!server/.env.example
+
+# Builds
+build/
+dist/
+
+# Fichiers d'IDE
+.idea/
+.vscode/
+.DS_Store
